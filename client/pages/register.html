@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Register - Taskbase: The Place to Manage Your Tasks</title>
+        <link rel="stylesheet" href="../css/register.css">
+    </head>
+    <body>
+        <div class="brand">Taskbase<span></span></div>
+        <div class="container">
+            <h2>Sign Up</h2>
+            <form method="POST" action="/register">
+                <div class="input-group">
+                    <!-- Username -->
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        placeholder="Enter username"
+                        required
+                    />
+
+                    <!-- Phone-->
+                     <input
+                        type="text"
+                        id="phone"
+                        name="phone"
+                        placeholder="Enter phone number"
+                        required
+                    />
+
+                    <!-- Email -->
+                     <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter email address"
+                        required
+                    />
+
+                    <!-- Password -->
+                     <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter password"
+                        required
+                    />
+
+                     <!-- Confirm Password -->
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        name="confirmPassword"
+                        placeholder="Confirm password"
+                        required
+                    />
+
+                    <button type="submit">Register</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="register-link">
+            <p>Already have an account? <a href="login.html">Login here</a></p>
+            <a href="index.html">Back to Home</a>
+        </div>
+    </body>
+</html>
